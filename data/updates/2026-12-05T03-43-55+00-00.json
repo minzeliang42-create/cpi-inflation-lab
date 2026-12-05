@@ -1,0 +1,141 @@
+{
+  "status": {
+    "state": "degraded",
+    "last_attempt": "2026-12-05T03:43:55+00:00",
+    "last_success": "2026-12-05T03:44:10+00:00",
+    "changed_observations": 0,
+    "message": "BLS价格检查成功；68类官方月度权重检查成功；部分来源受限，详见更新日志。",
+    "warnings": [
+      "Table 02: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/cpi.t02.htm",
+      "Table 01: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/cpi.t01.htm",
+      "新闻稿权重表暂不可达；采用已核验的API前一月口径，保留该项检查告警",
+      "年度权重检查：403 Client Error: Forbidden for url: https://www.bls.gov/cpi/tables/relative-importance/",
+      "发布日期检查：403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/cpi.htm"
+    ],
+    "weight_audit": {
+      "field": "aspects[name=Relative Importance]",
+      "excluded_field": "Relative Importance for previous year",
+      "reference_rule": "observation month minus one calendar month",
+      "complete_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "latest_reference_month": "2026-09",
+      "header_verified": false
+    },
+    "source_channels": [
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-05T03:43:55+00:00"
+      },
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-05T03:43:56+00:00"
+      },
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-05T03:43:57+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/cpi.t02.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-05T03:43:58+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/cpi.t01.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-05T03:43:59+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/cpi/tables/relative-importance/",
+        "http_status": 403,
+        "fetched_at": "2026-12-05T03:44:00+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-05T03:44:01+00:00"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "542f9e1c1e14a3eaf1be5ae059b38499d16a6e96e25439b1359701c457ef317a",
+      "fetched_at": "2026-12-05T03:43:55+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/542f9e1c1e14a3eaf1be5ae059b38499d16a6e96e25439b1359701c457ef317a.json"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "f39b833614880061a2acbb7a22c9c6ceea05afcbd14f6125d681990416a275e9",
+      "fetched_at": "2026-12-05T03:43:56+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/f39b833614880061a2acbb7a22c9c6ceea05afcbd14f6125d681990416a275e9.json"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "5e3e4d03ead39aa946a22502e53b31ac743607bcc18c0d10b08560977d9d771a",
+      "fetched_at": "2026-12-05T03:43:57+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/5e3e4d03ead39aa946a22502e53b31ac743607bcc18c0d10b08560977d9d771a.json"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/cpi.t02.htm",
+      "http_status": 403,
+      "sha256": "9a8ab24b06283c2f8c913b2d0b9b3de886de68209ee4428cf7d78180ae18f4d3",
+      "fetched_at": "2026-12-05T03:43:58+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/9a8ab24b06283c2f8c913b2d0b9b3de886de68209ee4428cf7d78180ae18f4d3.txt"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/cpi.t01.htm",
+      "http_status": 403,
+      "sha256": "b1558d24b6990ccb22494f51311a6cf35addf5c0de01ceb10773539b40e9c8a1",
+      "fetched_at": "2026-12-05T03:43:59+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/b1558d24b6990ccb22494f51311a6cf35addf5c0de01ceb10773539b40e9c8a1.txt"
+    },
+    {
+      "url": "https://www.bls.gov/cpi/tables/relative-importance/",
+      "http_status": 403,
+      "sha256": "0ac72c3413a47d28a58a18d0bebaae34bb6bab5e0d15c91fc7ae23caceed382c",
+      "fetched_at": "2026-12-05T03:44:00+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/0ac72c3413a47d28a58a18d0bebaae34bb6bab5e0d15c91fc7ae23caceed382c.txt"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "http_status": 403,
+      "sha256": "5ba6ee535daf89be57db005677d3e11c3db69232815e89f45b3e8db5b9214240",
+      "fetched_at": "2026-12-05T03:44:01+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-05/5ba6ee535daf89be57db005677d3e11c3db69232815e89f45b3e8db5b9214240.txt"
+    }
+  ],
+  "changes": []
+}
