@@ -1,0 +1,2489 @@
+{
+  "status": {
+    "state": "degraded",
+    "last_attempt": "2026-12-11T11:40:31+00:00",
+    "last_success": "2026-12-11T11:40:44+00:00",
+    "changed_observations": 138,
+    "message": "BLS价格检查成功；68类官方月度权重检查成功；部分来源受限，详见更新日志。",
+    "warnings": [
+      "Table 02: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/cpi.t02.htm",
+      "Table 01: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/cpi.t01.htm",
+      "新闻稿权重表暂不可达；采用已核验的API前一月口径，保留该项检查告警",
+      "年度权重检查：403 Client Error: Forbidden for url: https://www.bls.gov/cpi/tables/relative-importance/",
+      "发布日期检查：403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/cpi.htm"
+    ],
+    "weight_audit": {
+      "field": "aspects[name=Relative Importance]",
+      "excluded_field": "Relative Importance for previous year",
+      "reference_rule": "observation month minus one calendar month",
+      "complete_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "latest_reference_month": "2026-10",
+      "header_verified": false
+    },
+    "source_channels": [
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-11T11:40:31+00:00"
+      },
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-11T11:40:32+00:00"
+      },
+      {
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "http_status": 200,
+        "fetched_at": "2026-12-11T11:40:33+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/cpi.t02.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-11T11:40:34+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/news.release/cpi.t01.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-11T11:40:35+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/cpi/tables/relative-importance/",
+        "http_status": 403,
+        "fetched_at": "2026-12-11T11:40:36+00:00"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "http_status": 403,
+        "fetched_at": "2026-12-11T11:40:37+00:00"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+      "fetched_at": "2026-12-11T11:40:31+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af.json"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+      "fetched_at": "2026-12-11T11:40:32+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b.json"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+      "http_status": 200,
+      "sha256": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+      "fetched_at": "2026-12-11T11:40:33+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701.json"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/cpi.t02.htm",
+      "http_status": 403,
+      "sha256": "577c836ed85defceeaf7d360dc6d3ce3ad92d83037df77f0d4ce5ab1e32740af",
+      "fetched_at": "2026-12-11T11:40:34+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/577c836ed85defceeaf7d360dc6d3ce3ad92d83037df77f0d4ce5ab1e32740af.txt"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/cpi.t01.htm",
+      "http_status": 403,
+      "sha256": "0b7c2fdcd0d9cabb48c2cfc75b0724fa0357e6d224012962a7ec3b12a70d279e",
+      "fetched_at": "2026-12-11T11:40:35+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/0b7c2fdcd0d9cabb48c2cfc75b0724fa0357e6d224012962a7ec3b12a70d279e.txt"
+    },
+    {
+      "url": "https://www.bls.gov/cpi/tables/relative-importance/",
+      "http_status": 403,
+      "sha256": "b8b5d37804b81431a24c832515e405af9bf5f2ee50e25ed420e9cef43baf66ac",
+      "fetched_at": "2026-12-11T11:40:36+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/b8b5d37804b81431a24c832515e405af9bf5f2ee50e25ed420e9cef43baf66ac.txt"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "http_status": 403,
+      "sha256": "6c5a39477ecc58b96a8100110c8e4a1a284af3e9b5356ab39329263a0ddfec89",
+      "fetched_at": "2026-12-11T11:40:37+00:00",
+      "published_at": null,
+      "raw_file": "data/raw/2026-12-11/6c5a39477ecc58b96a8100110c8e4a1a284af3e9b5356ab39329263a0ddfec89.txt"
+    }
+  ],
+  "changes": [
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFA",
+        "kind": "price",
+        "value": 292.173,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFA",
+        "kind": "weight",
+        "value": 0.306,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFB",
+        "kind": "price",
+        "value": 415.66,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFB",
+        "kind": "weight",
+        "value": 0.708,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFC",
+        "kind": "price",
+        "value": 518.821,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFC",
+        "kind": "weight",
+        "value": 0.627,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFD",
+        "kind": "price",
+        "value": 268.425,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFD",
+        "kind": "weight",
+        "value": 0.333,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFE",
+        "kind": "price",
+        "value": 301.6,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFE",
+        "kind": "weight",
+        "value": 0.197,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFF",
+        "kind": "price",
+        "value": 314.951,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFF",
+        "kind": "weight",
+        "value": 0.355,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFG",
+        "kind": "price",
+        "value": 386.389,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFG",
+        "kind": "weight",
+        "value": 0.316,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFH",
+        "kind": "price",
+        "value": 274.807,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFH",
+        "kind": "weight",
+        "value": 0.116,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFJ",
+        "kind": "price",
+        "value": 269.493,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFJ",
+        "kind": "weight",
+        "value": 0.734,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFK",
+        "kind": "price",
+        "value": 442.17,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFK",
+        "kind": "weight",
+        "value": 0.534,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFL",
+        "kind": "price",
+        "value": 419.13,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFL",
+        "kind": "weight",
+        "value": 0.486,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFM",
+        "kind": "price",
+        "value": 208.915,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFM",
+        "kind": "weight",
+        "value": 0.263,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFN",
+        "kind": "price",
+        "value": 186.611,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFN",
+        "kind": "weight",
+        "value": 0.677,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFP",
+        "kind": "price",
+        "value": 163.218,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFP",
+        "kind": "weight",
+        "value": 0.307,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFR",
+        "kind": "price",
+        "value": 324.354,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFR",
+        "kind": "weight",
+        "value": 0.327,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFS",
+        "kind": "price",
+        "value": 311.913,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFS",
+        "kind": "weight",
+        "value": 0.221,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFT",
+        "kind": "price",
+        "value": 298.458,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFT",
+        "kind": "weight",
+        "value": 1.67,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFV",
+        "kind": "price",
+        "value": 402.163,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFV",
+        "kind": "weight",
+        "value": 5.304,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFW",
+        "kind": "price",
+        "value": 230.233,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFW",
+        "kind": "weight",
+        "value": 0.382,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEFX",
+        "kind": "price",
+        "value": 459.797,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEFX",
+        "kind": "weight",
+        "value": 0.435,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHA",
+        "kind": "price",
+        "value": 452.596,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHA",
+        "kind": "weight",
+        "value": 7.713,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHB",
+        "kind": "price",
+        "value": 189.617,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHB",
+        "kind": "weight",
+        "value": 1.341,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHC",
+        "kind": "price",
+        "value": 448.053,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHC",
+        "kind": "weight",
+        "value": 25.892,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHD",
+        "kind": "price",
+        "value": 175.681,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHD",
+        "kind": "weight",
+        "value": 0.286,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHE",
+        "kind": "price",
+        "value": 495.088,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHE",
+        "kind": "weight",
+        "value": 0.196,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "0d915a1a1e03f4759bf525cc41e5c38b0e1c6bce8f0901a9cc912b69a5f534af",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:31+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHF",
+        "kind": "price",
+        "value": 297.707,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHF",
+        "kind": "weight",
+        "value": 3.221,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHG",
+        "kind": "price",
+        "value": 339.487,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHG",
+        "kind": "weight",
+        "value": 1.148,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHH",
+        "kind": "price",
+        "value": 59.92,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHH",
+        "kind": "weight",
+        "value": 0.223,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHJ",
+        "kind": "price",
+        "value": 132.421,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHJ",
+        "kind": "weight",
+        "value": 0.841,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHK",
+        "kind": "price",
+        "value": 84.356,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHK",
+        "kind": "weight",
+        "value": 0.197,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHL",
+        "kind": "price",
+        "value": 56.984,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHL",
+        "kind": "weight",
+        "value": 0.543,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHM",
+        "kind": "price",
+        "value": 116.937,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHM",
+        "kind": "weight",
+        "value": 0.671,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEHN",
+        "kind": "price",
+        "value": 248.973,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEHN",
+        "kind": "weight",
+        "value": 0.83,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAA",
+        "kind": "price",
+        "value": 134.249,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAA",
+        "kind": "weight",
+        "value": 0.486,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAB",
+        "kind": "price",
+        "value": 122.519,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAB",
+        "kind": "weight",
+        "value": 0.126,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAC",
+        "kind": "price",
+        "value": 110.909,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAC",
+        "kind": "weight",
+        "value": 0.816,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAD",
+        "kind": "price",
+        "value": 104.977,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAD",
+        "kind": "weight",
+        "value": 0.149,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAE",
+        "kind": "price",
+        "value": 151.078,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAE",
+        "kind": "weight",
+        "value": 0.602,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAF",
+        "kind": "price",
+        "value": 119.113,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAF",
+        "kind": "weight",
+        "value": 0.097,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEAG",
+        "kind": "price",
+        "value": 230.331,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEAG",
+        "kind": "weight",
+        "value": 0.179,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETA",
+        "kind": "price",
+        "value": 124.216,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETA",
+        "kind": "weight",
+        "value": 6.938,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETB",
+        "kind": "price",
+        "value": 341.99,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETB",
+        "kind": "weight",
+        "value": 4.185,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETC",
+        "kind": "price",
+        "value": 187.575,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETC",
+        "kind": "weight",
+        "value": 0.338,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETD",
+        "kind": "price",
+        "value": 474.429,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETD",
+        "kind": "weight",
+        "value": 1.069,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETE",
+        "kind": "price",
+        "value": 858.676,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETE",
+        "kind": "weight",
+        "value": 2.531,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETF",
+        "kind": "price",
+        "value": 217.605,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETF",
+        "kind": "weight",
+        "value": 0.498,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SETG",
+        "kind": "price",
+        "value": 312.838,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SETG",
+        "kind": "weight",
+        "value": 1.714,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEMF",
+        "kind": "price",
+        "value": 132.287,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEMF",
+        "kind": "weight",
+        "value": 1.253,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEMG",
+        "kind": "price",
+        "value": 113.669,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEMG",
+        "kind": "weight",
+        "value": 0.13,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEMC",
+        "kind": "price",
+        "value": 459.384,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEMC",
+        "kind": "weight",
+        "value": 3.398,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "d3204f0b278770d784374032eb3e309bdbcc41a4ed868ca51c1b5be28ed39e6b",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:32+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEMD",
+        "kind": "price",
+        "value": 111.618,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEMD",
+        "kind": "weight",
+        "value": 2.626,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEME",
+        "kind": "price",
+        "value": 130.481,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEME",
+        "kind": "weight",
+        "value": 0.795,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERA",
+        "kind": "price",
+        "value": 123.876,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERA",
+        "kind": "weight",
+        "value": 1.039,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERB",
+        "kind": "price",
+        "value": 237.358,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERB",
+        "kind": "weight",
+        "value": 1.136,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERC",
+        "kind": "price",
+        "value": 126.749,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERC",
+        "kind": "weight",
+        "value": 0.531,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERD",
+        "kind": "price",
+        "value": 88.011,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERD",
+        "kind": "weight",
+        "value": 0.061,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERE",
+        "kind": "price",
+        "value": 35.408,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERE",
+        "kind": "weight",
+        "value": 0.399,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERF",
+        "kind": "price",
+        "value": 216.34,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERF",
+        "kind": "weight",
+        "value": 1.797,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SERG",
+        "kind": "price",
+        "value": 323.557,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SERG",
+        "kind": "weight",
+        "value": 0.119,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEEB",
+        "kind": "price",
+        "value": 939.476,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEEB",
+        "kind": "weight",
+        "value": 2.558,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEEC",
+        "kind": "price",
+        "value": 298.388,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEEC",
+        "kind": "weight",
+        "value": 0.069,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEED",
+        "kind": "price",
+        "value": 97.313,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEED",
+        "kind": "weight",
+        "value": 1.479,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEEE",
+        "kind": "price",
+        "value": 99.241,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEEE",
+        "kind": "weight",
+        "value": 1.645,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEGA",
+        "kind": "price",
+        "value": 113.168,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEGA",
+        "kind": "weight",
+        "value": 0.45,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEGB",
+        "kind": "price",
+        "value": 185.968,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEGB",
+        "kind": "weight",
+        "value": 0.668,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEGC",
+        "kind": "price",
+        "value": 379.917,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEGC",
+        "kind": "weight",
+        "value": 0.668,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEGD",
+        "kind": "price",
+        "value": 616.089,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEGD",
+        "kind": "weight",
+        "value": 0.927,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SEGE",
+        "kind": "price",
+        "value": 90.99,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-10",
+        "code": "SEGE",
+        "kind": "weight",
+        "value": 0.181,
+        "status": "official",
+        "scale": "all_cpi_pct",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS API Relative Importance; reference month = observation month minus 1 (verified against Table 2)"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SA0",
+        "kind": "price",
+        "value": 336.04,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    },
+    {
+      "old": [],
+      "new": {
+        "month": "2026-11",
+        "code": "SA0L1E",
+        "kind": "price",
+        "value": 339.968,
+        "status": "official",
+        "scale": "index",
+        "source": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "source_hash": "1bbfbc681865154beb175a77d94ee09dff2794f4d905d206f0e2108029b40701",
+        "published_at": "",
+        "fetched_at": "2026-12-11T11:40:33+00:00",
+        "basis": "",
+        "method": "BLS CPI-U NSA official index"
+      }
+    }
+  ]
+}
